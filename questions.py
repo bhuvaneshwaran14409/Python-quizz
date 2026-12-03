@@ -39,3 +39,9 @@ QUESTIONS = {
          "answer": "4",
          "explanation": "range(1, 5) stops before 5."},
         {"question": "Which loop is best when you do not know how many repeats you need?",
+         "options": ["for", "while", "if", "break"],
+         "answer": "while",
+         "explanation": "A while loop repeats as long as its condition is true."
+         }
+]
+}
