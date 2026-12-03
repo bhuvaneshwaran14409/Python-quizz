@@ -89,6 +89,7 @@ QUESTIONS = {
         {"question": "Where do variables created inside a function exist?",
          "options": ["Everywhere", "Only inside that function", "Only in loops", "In other files"],
          "answer": "Only inside that function",
-         "explanation": "They have local scope."},
+         "explanation": "They have local scope."
+        },
     ],
 }
